@@ -10,7 +10,7 @@ http://www.digikey.com/product-detail/en/L4940V5/497-1404-5-ND/585925
 
 ### Parts list
 
-For 0.4:  https://docs.google.com/spreadsheets/d/1GBuHSpaCLA2EbN3OOJWe4kTiJWiZ1Trc5mMFSvcZXjI/edit?usp=sharing
+- For 0.4:  https://docs.google.com/spreadsheets/d/1GBuHSpaCLA2EbN3OOJWe4kTiJWiZ1Trc5mMFSvcZXjI/edit?usp=sharing
 
 
 

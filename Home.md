@@ -7,6 +7,10 @@ http://www.mouser.com/ProductDetail/STMicroelectronics/LD1117V50/?qs=arR7071Fstd
 http://www.mouser.com/ProductDetail/STMicroelectronics/LF50ABV-DG/?qs=WHlX%252b%252b9%2fRwD%252bVugH%252bziSdQ%3d%3d
 
 
+Parts list for ver 0.4:
+
+https://docs.google.com/spreadsheets/d/1GBuHSpaCLA2EbN3OOJWe4kTiJWiZ1Trc5mMFSvcZXjI/edit?usp=sharing
+
 
 
 

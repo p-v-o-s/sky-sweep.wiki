@@ -1,4 +1,4 @@
-5V 1.5 Amp LDO, 1.1V dropout -- LD1117V5 (ver 0.2):
+5V 1.5 Amp LDO, 1.1V dropout -- LD1117V5 (ver 0.3):
 
 http://www.mouser.com/ProductDetail/STMicroelectronics/LD1117V50/?qs=arR7071Fstdq5MS%2FejBvyQ%3D%3D
 

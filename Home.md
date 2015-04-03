@@ -8,7 +8,7 @@ http://www.mouser.com/ProductDetail/STMicroelectronics/LF50ABV-DG/?qs=WHlX%252b%
 - 5V 1.5 Amp LDO, .5V dropout -- L4940V5 (same footprint as LF50ABV:  IN GND OUT): 
 http://www.digikey.com/product-detail/en/L4940V5/497-1404-5-ND/585925
 
-- 5V 2 Amp LDO, .45 dropout -- BA50DD0T-ND: http://www.digikey.com/product-detail/en/BA50DD0T/BA50DD0T-ND/2337067
+- 5V 2 Amp LDO, .45V dropout -- BA50DD0T-ND: http://www.digikey.com/product-detail/en/BA50DD0T/BA50DD0T-ND/2337067
 
 ### Parts list
 
